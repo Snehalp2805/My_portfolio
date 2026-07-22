@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h2 class="logo">Creative Developer</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#education">Education</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <h1>Hello, I'm <span>Snehal Phad</span></h1>
+    <p class="typing"></p>
+    <button onclick="scrollToSection('projects')">View Projects</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about glass">
+    <h2>About Me</h2>
+
+    <p>
+      Hello! I'm <strong>Snehal Phad</strong>, a passionate Web Developer who builds
+      modern and scalable applications.
+    </p>
+
+    <p>
+      I work with <strong>HTML, CSS, JavaScript, Java, and MySQL</strong> and love creating
+      real-world solutions like AI systems and web apps.
+    </p>
+
+    <!-- Education Section -->
+<section id="education" class="education">
+  <h2>Education</h2>
+
+  <div class="education-container">
+
+    <div class="edu-card glass">
+      <h3>Master of Computer Applications (MCA)</h3>
+      <p class="college">MET Institute of Engineering, Nashik</p>
+      <p>Currently Pursuing</p>
+    </div>
+
+    <div class="edu-card glass">
+      <h3>Bachelor of Computer Science (BCS)</h3>
+      <p class="college">KVN Naik College, Nashik</p>
+      <p>CGPA: <strong>8.44</strong></p>
+    </div>
+
+    <div class="edu-card glass">
+      <h3>Higher Secondary Education (12th)</h3>
+      <p class="college">Yashwant Vidyalay Nimon</p>
+      <p>Percentage: <strong>53.33%</strong></p>
+    </div>
+
+  </div>
+</section>
+
+    <!-- Skills Section -->
+    <section id="Skills" class="Skills">
+<div class="skills-section">
+  <h3 class="skill-title">Technical Skills</h3>
+
+  <div class="skills-grid">
+
+    <div class="skill-card">
+      <div class="circle" data-percent="90">
+        <svg>
+          <circle cx="60" cy="60" r="50"></circle>
+          <circle cx="60" cy="60" r="50" class="progress html"></circle>
+        </svg>
+        <div class="number">90%</div>
+      </div>
+      <h4>HTML & CSS</h4>
+    </div>
+
+    <div class="skill-card">
+      <div class="circle" data-percent="75">
+        <svg>
+          <circle cx="60" cy="60" r="50"></circle>
+          <circle cx="60" cy="60" r="50" class="progress java"></circle>
+        </svg>
+        <div class="number">75%</div>
+      </div>
+      <h4>Java</h4>
+    </div>
+
+    <div class="skill-card">
+      <div class="circle" data-percent="70">
+        <svg>
+          <circle cx="60" cy="60" r="50"></circle>
+          <circle cx="60" cy="60" r="50" class="progress mysql"></circle>
+        </svg>
+        <div class="number">70%</div>
+      </div>
+      <h4>MySQL</h4>
+    </div>
+
+    <div class="skill-card">
+      <div class="circle" data-percent="80">
+        <svg>
+          <circle cx="60" cy="60" r="50"></circle>
+          <circle cx="60" cy="60" r="50" class="progress js"></circle>
+        </svg>
+        <div class="number">80%</div>
+      </div>
+      <h4>JavaScript</h4>
+    </div>
+
+  </div>
+</div>
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+      <div class="project-card glass">
+        <h3>AI Health System</h3>
+        <p>AI-based rural health diagnosis system</p>
+      </div>
+    </div>
+
+  </section>
+
+
+
+  <footer>
+    <p>© 2026 Snehal Phad</p>
+  </footer>
+
+</body>
+</html>
